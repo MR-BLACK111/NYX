@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nyx1337 - Level 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body dir="rtl">
+  <div id="startScreen" class="center">
+    <h1 class="title">NYX1337</h1>
+    <h3 class="subtitle">صنع من قبل BLACK</h3>
+    <button id="startBtn" class="btn">ابدأ اللعبة</button>
+    <div id="levelSelect" style="margin-bottom: 20px;">
+      <label style="color:gold;">اختر المستوى</label>
+      <select id="level" style="padding:6px;border-radius:8px;background:black;color:gold;">
+        <!-- 50 مستوى -->
+        <option value="1">المستوى 1</option>
+        <option value="2">المستوى 2</option>
+        <option value="3">المستوى 3</option> 
+        <option value="4">المستوى 4</option>
+        <option value="5">المستوى 5</option>
+        <option value="6">المستوى 6</option>
+        <option value="7">المستوى 7</option>
+        <option value="8">المستوى 8</option>
+        <option value="9">المستوى 9</option>
+        <option value="10">المستوى 10</option>
+        <option value="11">المستوى 11</option>
+        <option value="12">المستوى 12</option>
+        <option value="13">المستوى 13</option>
+        <option value="14">المستوى 14</option>
+        <option value="15">المستوى 15</option>
+        <option value="16">المستوى 16</option>
+        <option value="17">المستوى 17</option>
+        <option value="18">المستوى 18</option>
+        <option value="19">المستوى 19</option>
+        <option value="20">المستوى 20</option>
+        <option value="21">المستوى 21</option>
+        <option value="22">المستوى 22</option>
+        <option value="23">المستوى 23</option>
+        <option value="24">المستوى 24</option>
+        <option value="25">المستوى 25</option>
+        <option value="26">المستوى 26</option>
+        <option value="27">المستوى 27</option>
+
+      </select>
+    </div>
+  </div>
+
+  <div id="imageView" class="hidden center">
+    <h2 id="previewTitle">🔆 ركّز في الصورة - المستوى الأول</h2>
+    <canvas id="previewCanvas" width="720" height="480"></canvas>
+    <p>الوقت المتبقي: <span id="imageCountdown">20</span> ثانية</p>
+    <button id="skipBtn" class="skip-btn">SKIP</button>
+  </div>
+
+  <div id="puzzleView" class="hidden center">
+    <h2 id="levelTitle" class="level-title">المستوى الأول</h2>
+    <h2>🧩 رتب الصورة</h2>
+    <canvas id="gameCanvas" width="720" height="480"></canvas>
+    <div class="info">
+      <p>المحاولات المتبقية: <span id="attempts">3</span></p>
+      <p>الوقت: <span id="puzzle-timer">90</span> ثانية</p>
+    </div>
+    <button id="finishBtn" class="btn disabled">Finish</button>
+  </div>
+
+  <div id="dialog" class="dialog hidden">
+    <div class="dialog-content">
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogMsg"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
